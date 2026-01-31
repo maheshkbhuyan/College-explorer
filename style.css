@@ -1,0 +1,18 @@
+body{
+   
+    background-color: rgb(194, 167, 167);
+    
+}
+h1{
+    text-align: center;
+    color: blueviolet;
+}
+.cont{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+ul{
+    text-align: center;
+    list-style-type: none;
+}
